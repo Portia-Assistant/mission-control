@@ -1,0 +1,116 @@
+import { seed } from 'convex/server'
+import { v } from 'convex/values'
+
+export default seed({
+  activities: [
+    {
+      type: 'system',
+      title: 'Gateway Started',
+      description: 'OpenClaw gateway service initialized',
+      status: 'completed',
+      timestamp: Date.now() - 86400000,
+    },
+    {
+      type: 'agent',
+      title: 'Portia activated',
+      description: 'Primary assistant agent started',
+      status: 'completed',
+      metadata: { agent: 'portia' },
+      timestamp: Date.now() - 7200000,
+    },
+    {
+      type: 'task',
+      title: 'Hedgeye Daily Research',
+      description: 'Morning research brief generated',
+      status: 'completed',
+      timestamp: Date.now() - 3600000,
+    },
+  ],
+  calendarEvents: [
+    {
+      title: 'Team Standup',
+      description: 'Daily sync with agent team',
+      startTime: Date.now() + 3600000,
+      endTime: Date.now() + 5400000,
+      type: 'meeting',
+      color: '#15706A',
+      allDay: false,
+      createdAt: Date.now(),
+    },
+    {
+      title: 'Market Review',
+      description: 'Weekly portfolio analysis',
+      startTime: Date.now() + 86400000,
+      endTime: Date.now() + 88200000,
+      type: 'task',
+      color: '#8F3E0C',
+      allDay: false,
+      createdAt: Date.now(),
+    },
+  ],
+  tasks: [
+    {
+      title: 'Review content drafts',
+      description: '3 drafts pending review',
+      status: 'pending',
+      priority: 'medium',
+      category: 'Content',
+      createdAt: Date.now(),
+      updatedAt: Date.now(),
+    },
+    {
+      title: 'Update agent configurations',
+      description: 'Model fallbacks need review',
+      status: 'in_progress',
+      priority: 'low',
+      category: 'Operations',
+      createdAt: Date.now() - 3600000,
+      updatedAt: Date.now(),
+    },
+  ],
+  contacts: [
+    {
+      name: 'Jason Hunsucker',
+      email: 'hunsucker@sequoiaadvisorgroup.com',
+      platform: 'imessage',
+      platformId: '+15026456337',
+      tags: ['owner', 'primary'],
+      lastContacted: Date.now() - 1800000,
+      createdAt: Date.now() - 604800000,
+    },
+  ],
+  contentDrafts: [
+    {
+      title: 'Weekly Market Commentary',
+      body: '# Market Update\n\nThis week...',
+      platform: 'newsletter',
+      status: 'review',
+      author: 'Content Agent',
+      tags: ['market', 'weekly'],
+      createdAt: Date.now() - 172800000,
+      updatedAt: Date.now(),
+    },
+  ],
+  ecosystemProducts: [
+    {
+      name: 'Sequoia Advisor Group',
+      slug: 'sequoia',
+      status: 'active',
+      description: 'Wealth management and advisory firm',
+      category: 'Business',
+      health: 'healthy',
+      createdAt: Date.now(),
+      updatedAt: Date.now(),
+    },
+    {
+      name: 'GivApp',
+      slug: 'givapp',
+      status: 'active',
+      description: 'Fundraising platform for churches',
+      category: 'Technology',
+      health: 'healthy',
+      createdAt: Date.now(),
+      updatedAt: Date.now(),
+    },
+  ],
+})
